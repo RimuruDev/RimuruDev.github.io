@@ -30,7 +30,7 @@ jobs:
       - name: Test synchronization
         run: python -m unittest discover -s tests -v
 
-      - name: Fetch and compare app-ads.txt
+      - name: Fetch and compare full app-ads.txt from CAS developer page
         id: sync
         run: |
           set -euo pipefail
