@@ -3032,6 +3032,7 @@ ironsrc.com, 361605, DIRECT
 kidoz.net, 15614, RESELLER, a109366414b7335e
 krushmedia.com, AJxF6R572a9M6CaTvK, RESELLER
 krushmedia.com, AJxF6R585a9M6CaTvK, RESELLER
+krushmedia.com, ajxf6R585a9m6Catvk, RESELLER
 lacunaads.com, 13867164, DIRECT
 lacunads.com, LC13f68588aa4ee212, RESELLER
 lacunads.com, LC30d3194a80bb021d, RESELLER
@@ -5592,6 +5593,7 @@ themediagrid.com, 1MGSH, RESELLER, 35d5010d7789b49d
 themediagrid.com, 2BYX51, RESELLER, 35d5010d7789b49d
 themediagrid.com, A249ED, RESELLER, 35d5010d7789b49d
 themediagrid.com, FH3TKJ, RESELLER, 35d5010d7789b49d
+themediagrid.com, fh3tkj, RESELLER, 35d5010d7789b49d
 themediagrid.com, G1Q94U, RESELLER, 35d5010d7789b49d
 themediagrid.com, PLTXGE, RESELLER, 35d5010d7789b49d
 themediagrid.com, YUPM3V, RESELLER, 35d5010d7789b49d
