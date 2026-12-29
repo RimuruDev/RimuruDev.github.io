@@ -1,0 +1,12 @@
+name: Check app-ads.txt
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          grep -Eq '^google\.com, pub-[0-9]{16}, DIRECT,' app-ads.txt
+          if grep -Eiq '^(OwnerDomain=cas\.ai|cas\.ai,)' app-ads.txt; then exit 1; fi
